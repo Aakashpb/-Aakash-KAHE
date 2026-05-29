@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details | Aakash P B</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-details-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 80px; /* offset for navbar */
+        }
+        .project-details-card {
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+        }
+        .project-details-img {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 16px;
+            margin-bottom: 2rem;
+            border: 1px solid var(--accent-1);
+            box-shadow: var(--accent-glow);
+        }
+        .back-btn {
+            display: inline-block;
+            margin-top: 2.5rem;
+        }
+        .project-title {
+            color: var(--accent-2);
+            margin-bottom: 1.5rem;
+            font-size: 2.5rem;
+        }
+        .project-desc {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="starfield"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">Aakash P B<span>.</span></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#projects">Back to Projects</a></li>
+        </ul>
+    </nav>
+
+    <section class="project-details-section section">
+        <div class="container">
+            <div class="glass-card project-details-card fade-in appear" id="project-container">
+                <!-- Content will be injected here by JS -->
+            </div>
+            <div style="text-align: center;">
+                <a href="index.html#projects" class="btn secondary-btn back-btn"><i class="fas fa-arrow-left"></i> Back to Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script>
+        const projectsData = {
+            'pregnancy': {
+                title: 'Pregnancy Health Monitoring Smart Watch',
+                images: ['assets/pregnancy_cover.jpeg', 'assets/pregnancy_cover1.jpeg', 'assets/pregnancy_cover2.jpeg'],
+                description: 'The Pregnancy Health Monitoring Smart Watch is an innovative wearable healthcare device designed to support pregnant women by continuously monitoring important health parameters during pregnancy. The smart watch uses IoT sensors and smart technology to track vital signs such as heart rate, body temperature, blood pressure, oxygen level, sleep patterns, stress level, and fetal movement indications. The collected data is analyzed in real time and displayed through a mobile application connected via Bluetooth or Wi-Fi.<br><br>The system is designed to provide early alerts and emergency notifications to family members or doctors if abnormal health conditions are detected. It also includes features such as medication reminders, hydration tracking, appointment notifications, and daily health tips for maternal care. The wearable device aims to improve maternal safety, reduce health risks during pregnancy, and provide continuous remote monitoring for both mother and baby.<br><br>This project combines Artificial Intelligence, IoT, embedded systems, and healthcare technology to create a smart and user-friendly solution for modern pregnancy care. The main objective of the project is to enhance prenatal healthcare accessibility, ensure timely medical attention, and promote a healthier pregnancy experience through smart wearable technology.'
+            },
+            'ai-diagnose': {
+                title: 'AI Health Diagnose',
+                images: ['assets/ai_health1.jpeg', 'assets/ai_health2.jpeg', 'assets/ai_health3.jpeg'],
+                description: 'AI Health Diagnose is an advanced multi-modal AI agent designed to automate the disease diagnosis process by analyzing patient symptoms, medical records, laboratory reports, and medical images such as X-rays, MRI scans, CT scans, and skin images. The system integrates Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing (NLP), and Computer Vision technologies to provide fast, accurate, and intelligent healthcare assistance.<br><br>The platform allows users to input symptoms through text or voice, upload medical reports and diagnostic images, and receive AI-generated predictions about possible diseases and health conditions. The multi-modal AI agent combines data from multiple sources to improve diagnostic accuracy and provide personalized health suggestions, including medication guidance, lifestyle recommendations, diet plans, and advice on when to seek professional medical attention.<br><br>The system also features real-time health monitoring, patient history analysis, risk prediction, and emergency alert capabilities. By leveraging deep learning models for image analysis and NLP models for symptom understanding, the AI agent can support doctors and healthcare providers in making faster and more informed decisions.<br><br>This project demonstrates the integration of AI-driven healthcare automation with smart diagnostic technologies to create an intelligent, reliable, and user-friendly medical support system for the future.'
+            },
+            'diabetes': {
+                title: 'Diabetes Prediction System',
+                images: ['assets/diabetis_cover1.jpeg', 'assets/diabetis_cover2.jpeg', 'assets/diabetis_cover3.jpeg'],
+                description: 'AI Health Diagnose is an advanced multi-modal AI agent designed to automate the disease diagnosis process by analyzing patient symptoms, medical records, laboratory reports, and medical images such as X-rays, MRI scans, CT scans, and skin images. The system integrates Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing (NLP), and Computer Vision technologies to provide fast, accurate, and intelligent healthcare assistance.<br><br>The platform allows users to input symptoms through text or voice, upload medical reports and diagnostic images, and receive AI-generated predictions about possible diseases and health conditions. The multi-modal AI agent combines data from multiple sources to improve diagnostic accuracy and provide personalized health suggestions, including medication guidance, lifestyle recommendations, diet plans, and advice on when to seek professional medical attention.<br><br>The system also features real-time health monitoring, patient history analysis, risk prediction, and emergency alert capabilities. By leveraging deep learning models for image analysis and NLP models for symptom understanding, the AI agent can support doctors and healthcare providers in making faster and more informed decisions.<br><br>This project demonstrates the integration of AI-driven healthcare automation with smart diagnostic technologies to create an intelligent, reliable, and user-friendly medical support system for the future.'
+            },
+            'designing': {
+                title: '3D Designing & Modeling',
+                images: ['assets/designs_1.jpeg', 'assets/designs_2.jpeg', 'assets/designs_3.jpeg'],
+                description: 'I am a beginner in 3D design and currently learning to create models, animations, and visual content using Blender software. I am developing skills in areas such as 3D modeling, texturing, lighting, rendering, and basic animation. Through practical projects and creative experimentation, I am exploring how to design realistic and interactive digital objects and environments.<br><br>As a starting learner, I am gaining knowledge about the Blender interface, object creation tools, sculpting techniques, material editing, and camera controls. I am also learning the fundamentals of rendering and visual effects to improve the quality and realism of my designs. This learning process helps me strengthen my creativity, problem-solving ability, and understanding of digital design workflows.<br><br>My goal is to build strong foundational skills in 3D design and gradually work on advanced projects related to animation, game assets, product visualization, and multimedia content creation. By learning Blender, I aim to improve my technical and artistic abilities and explore opportunities in fields such as animation, gaming, graphic design, and creative technology.'
+            }
+        };
+
+        const urlParams = new URLSearchParams(window.location.search);
+        const projectId = urlParams.get('id');
+        const container = document.getElementById('project-container');
+
+        if (projectId && projectsData[projectId]) {
+            const project = projectsData[projectId];
+            let imagesHTML = '';
+            if (project.images) {
+                imagesHTML = `
+                <div class="project-details-img" style="height: 450px; overflow: hidden; padding: 0;">
+                    <div class="slideshow">
+                        ${project.images.map((img, index) => `<img src="${img}" class="slide-${index + 1}" alt="${project.title}" style="border-radius: 16px;">`).join('')}
+                    </div>
+                </div>`;
+            } else {
+                imagesHTML = `<img src="${project.image}" alt="${project.title}" class="project-details-img">`;
+            }
+            container.innerHTML = `
+                ${imagesHTML}
+                <h2 class="project-title">${project.title}</h2>
+                <p class="project-desc">${project.description}</p>
+            `;
+        } else {
+            container.innerHTML = `<h2 class="project-title">Project Not Found</h2><p class="project-desc">The requested project could not be found.</p>`;
+        }
+    </script>
+</body>
+</html>
